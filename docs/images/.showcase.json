@@ -1,0 +1,176 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Coordinate Codex agents that turn a brief into a tested app, using parallel Archil sandboxes and checked pull requests.",
+   "icon_sha256": "887afd9061e99cc59341384d1d566e36fcb0fb7a75d00b2e40438c53e8e8ca65",
+   "language": "TypeScript",
+   "license": "MIT",
+   "override_sha256": "02b007dcc66b213a30e0ee0bfd8b2f71640f8e231b7b5e0abfc79681741cbf2f",
+   "owner": "CompleteTech-Hackathon-Submissions",
+   "repo": "agent-fan-out",
+   "topics": [
+    "agent-swarm",
+    "agentic-coding",
+    "ai-agents",
+    "archil",
+    "codex",
+    "devtools",
+    "github-automation",
+    "hackathon",
+    "hono",
+    "keenable",
+    "llm",
+    "multi-agent",
+    "openai",
+    "orchestration",
+    "sandbox",
+    "typescript"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "a65a3a18d3a431882d43885acc8ff5b793d10b28269e90731a2ba70a70b89d40"
+   },
+   "docs/assets/banner.png": {
+    "sha256": "2c389c54acf2be176298f406914c3c940c8fc9a6103747ae80addf67327bf27b"
+   },
+   "docs/assets/dashboard-resume.png": {
+    "sha256": "6d70e7f4845a05af8aff353ab85c1722d4a795c2309e7fdef3503158352a80df"
+   },
+   "docs/assets/dashboard.gif": {
+    "sha256": "fe56526f4f2441cafe377b69204b8a82f4240df3efcd572bb7859a57a417ba76"
+   },
+   "docs/diagrams/overview.png": {
+    "sha256": "5c7bec96259179dae5247e2cfdb7d1a745d78361d35416ff0e87e668bf0ac078"
+   },
+   "docs/diagrams/parallel-workers.png": {
+    "sha256": "79d2a63b93f88c302d287ab4ba2ff357978ecdc14e0ff4eb59ec116ce21db0a3"
+   },
+   "docs/diagrams/stop-resume.png": {
+    "sha256": "73a76cf05542db7f5bffaa962fa04003ec1ca0ffca14e20ab5f251397a37ba3a"
+   },
+   "docs/diagrams/verification-gate.png": {
+    "sha256": "64865c2481d83f7a3af6e7a636e8e30848b0ec33cd981bbe9f88235a9d56be07"
+   },
+   "docs/images/banner.png": {
+    "sha256": "c1891e0daa5eb6b1708e462cbdc8d20be513cd2d265c9094a317b09f2f9b87e8"
+   },
+   "docs/images/card.svg": {
+    "sha256": "1153b66667d6dd18c7dd174945804b57414371a67f4c93184e2743ae1837ab33"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "14143423a4c5c9e5316245787cf090ed08c881e3e724c5f62ce2f65e337e9986",
+ "inputs": {
+  "description": "Coordinate Codex agents that turn a brief into a tested app, using parallel Archil sandboxes and checked pull requests.",
+  "icon_sha256": "887afd9061e99cc59341384d1d566e36fcb0fb7a75d00b2e40438c53e8e8ca65",
+  "language": "TypeScript",
+  "license": "MIT",
+  "override_sha256": "02b007dcc66b213a30e0ee0bfd8b2f71640f8e231b7b5e0abfc79681741cbf2f",
+  "owner": "CompleteTech-Hackathon-Submissions",
+  "repo": "agent-fan-out",
+  "topics": [
+   "agent-swarm",
+   "agentic-coding",
+   "ai-agents",
+   "archil",
+   "codex",
+   "devtools",
+   "github-automation",
+   "hackathon",
+   "hono",
+   "keenable",
+   "llm",
+   "multi-agent",
+   "openai",
+   "orchestration",
+   "sandbox",
+   "typescript"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 151957,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.6,
+      117.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "manifest",
+     "text": "Node 22+"
+    },
+    {
+     "box": [
+      649.1,
+      241.6,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "14143423a4c5c9e5316245787cf090ed08c881e3e724c5f62ce2f65e337e9986",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1453471360,
+   "scale": 2,
+   "sha256": "c1891e0daa5eb6b1708e462cbdc8d20be513cd2d265c9094a317b09f2f9b87e8"
+  },
+  "card.svg": {
+   "bytes": 24122,
+   "fingerprint": "14143423a4c5c9e5316245787cf090ed08c881e3e724c5f62ce2f65e337e9986",
+   "repository_id": 1453471360,
+   "sha256": "1153b66667d6dd18c7dd174945804b57414371a67f4c93184e2743ae1837ab33"
+  }
+ },
+ "provenance": {
+  "fingerprint": "14143423a4c5c9e5316245787cf090ed08c881e3e724c5f62ce2f65e337e9986",
+  "first_run_at": "2026-12-28T23:09:20Z",
+  "last_changed_at": "2026-12-28T23:09:20Z",
+  "last_run_at": "2026-12-28T23:09:20Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/assets/banner.png",
+   "docs/assets/dashboard-resume.png",
+   "docs/assets/dashboard.gif",
+   "docs/diagrams/overview.png",
+   "docs/diagrams/parallel-workers.png",
+   "docs/diagrams/stop-resume.png",
+   "docs/diagrams/verification-gate.png",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-Hackathon-Submissions/agent-fan-out",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

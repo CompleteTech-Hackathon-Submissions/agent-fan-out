@@ -1,9 +1,21 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="agent-fan-out by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**CompleteTech Hackathon Submissions** · [All repositories](https://github.com/CompleteTech-Hackathon-Submissions) · [Docs](docs/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+<!-- showcase:nav:end -->
+
 <div align="center">
 
 <img src="docs/assets/banner.png" alt="Archil Agent Swarm: a planner, forked Codex workers and a deterministic gate turn a brief into a tested app, one verified pull request at a time" width="100%">
 
+# Agent Fan-Out
+
 <p>
-  <a href="https://github.com/CompleteDotTech/archil-agent-fan-out/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/CompleteDotTech/archil-agent-fan-out/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/CompleteTech-Hackathon-Submissions/agent-fan-out/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/CompleteTech-Hackathon-Submissions/agent-fan-out/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-10b981?style=flat"></a>
   <img alt="Node 22.19+" src="https://img.shields.io/badge/node-%E2%89%A522.19-22d3ee?style=flat&logo=nodedotjs&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-ESM-8b5cf6?style=flat&logo=typescript&logoColor=white">
@@ -55,8 +67,8 @@ This command does not demonstrate real research, real Archil workers or GitHub P
 This needs no cloud account and no API keys. `--local` swaps Archil for a local runner and GitHub for a bare git remote. `--fake-agent` replays canned worker output, so the full pipeline runs (plan → fork → gate → sequential merge → acceptance tests) in about **10 seconds**.
 
 ```bash
-git clone https://github.com/CompleteDotTech/archil-agent-fan-out.git
-cd archil-agent-fan-out
+git clone https://github.com/CompleteTech-Hackathon-Submissions/agent-fan-out.git
+cd agent-fan-out
 npm ci
 npm run swarm -- --brief demo/bookmark-brief.md --repo demo/bookmarks --local --fake-agent
 ```
@@ -238,10 +250,6 @@ Tests code against the ports in [`src/contracts/types.ts`](src/contracts/types.t
 
 Built for the **Archil hackathon** (November 2026) on [Archil](https://archil.com) sandboxes, disks and SQLite, with research from [Keenable](https://keenable.ai) and coding agents from [OpenAI Codex](https://github.com/openai/codex).
 
-## 📄 License
-
-[MIT](LICENSE) © 2026 Timothy Wayne Gregg
-
 ## Hackathon Opportunity Radar demo
 
 The next demo pairs a useful hackathon discovery app with visible research agents: event discovery, requirements verification, and prizes/judging comparison. The intended evidence trail is **source → research finding → task → implementation → verified PR → working app**. This is an implementation brief; the existing bookmark demo remains the fallback.
@@ -284,3 +292,25 @@ a verified feature, and ends on the delivered app. Recovery is optional after th
 core story works. Preserve unrelated edits and report concrete verification,
 remaining blockers and the exact procedure for starting the judges' run.
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Timothy Wayne Gregg
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
